@@ -65,7 +65,7 @@ The resulting Base 15 grade is rounded to the nearest whole number and mapped to
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Graerin22/UM-Grade_Tracker.git
-   cd your-repo-name
+   cd UM-Grade_Tracker
    ```
 
 2. **Install dependencies**
