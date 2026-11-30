@@ -96,7 +96,7 @@ r2_col2.metric('Need for Distinction (90)', format_needed_score(need_distinction
 r2_col3.metric('Need for High Distinction (96)', format_needed_score(need_high_distinction))
 
 st.subheader('Track Likelihood Breakdown (%)')
-chart_df = pd.DataFrame({'Track':['At-Risk', 'Nedd Support', 'On-Track', 'Excelling'],
+chart_df = pd.DataFrame({'Track':['At-Risk', 'Need Support', 'On-Track', 'Excelling'],
                          'Probability (%)':[prob_map['At-Risk'],
                                             prob_map['Need Support'],
                                             prob_map['On-Track'],
