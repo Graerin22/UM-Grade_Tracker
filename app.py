@@ -33,7 +33,7 @@ def format_needed_score(score):
     if score <= 0:
         return 'Already secured'
     elif score > 100:
-        return 'Above 100% (Not possible)'
+        return 'Not possible'
     else:
         return f'{score:.2f}%'
 
