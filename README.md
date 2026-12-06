@@ -2,6 +2,9 @@
 
 An interactive Streamlit web application that calculates current course standing under a **Base 15 grading system**, determines the exact final exam score needed to hit target grade tiers, and uses a Machine Learning model (`RandomForestClassifier`) to predict a student's final performance track before the final exam.
 
+<img width="1471" height="917" alt="image" src="https://github.com/user-attachments/assets/fdbe89ff-6c37-4a6e-9161-334900eaf4fb" />
+
+
 **Live App:** [View on Streamlit Community Cloud](https://um-gradetracker-hxpyfxzgczzvnistaipz3r.streamlit.app/)
 
 ---
